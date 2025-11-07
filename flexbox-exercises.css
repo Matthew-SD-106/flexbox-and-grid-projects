@@ -1,0 +1,60 @@
+/*
+
+Properties to use:
+- display
+- flex-direction
+- justify-content
+- align-items
+- gap
+- order
+- flex-grow
+
+- padding
+
+*/
+
+/* Your code here... */
+
+#basics .example{
+    display: flex;
+}
+
+#alignment .justify-content{
+    display: flex;
+    justify-content:space-between;
+}
+
+#alignment .align-items{
+    display: flex;
+    align-items: center;
+}
+
+#alignment .content{
+    display: flex;
+    justify-content: space-around
+}
+
+
+#growing .flex-grow {
+    display: flex;
+}
+
+.grow-1{
+    flex-grow: 5;
+}
+
+.grow-2{
+    flex-grow: 10;
+}
+
+.grow-3{
+    flex-grow: 5;
+}
+
+#order .order{
+    display: flex;
+}
+
+.order-2{
+    order: -1;
+}
